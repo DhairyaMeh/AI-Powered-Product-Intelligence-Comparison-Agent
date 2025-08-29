@@ -1,0 +1,40 @@
+{
+  "search_results": "Amazon.sa: https://www.amazon.sa/BONATO-ORGANIC-CHOCOLATE-FILLED-PILLOWS/dp/B0925J8W22 \n\nAmazon.ae: https://www.amazon.ae/BONATO-ORGANIC-CHOCOLATE-FILLED-PILLOWS/dp/B0925J8W22",
+  "product_data": {
+    "url": "https://amzn.eu/d/bO3F2Xu",
+    "MANUFACTURER": "‎Schar",
+    "BRAND": "‎Schär",
+    "SUBBRAND": "Cereal",
+    "SUBSERIE": "Schar",
+    "PACKEDSKUQUANTITY": "5",
+    "SINGLESKUSIZE": "300g",
+    "SIZETYPE": "g",
+    "PACKEDUNITQUANTITY": "5",
+    "PACKAGING": "Can",
+    "SKUNAME": "Schar Cereal Flakes, 300 g",
+    "VEGAN": "No",
+    "GLUTEN": "No",
+    "ORGANIC": "No",
+    "FLAVOUR": "That You Love"
+  },
+  "analysis_summary": {
+    "data_completeness": "100.0% (14/14 fields)",
+    "key_attributes": [
+      "MANUFACTURER: ‎Schar",
+      "BRAND: ‎Schär",
+      "SUBBRAND: Cereal",
+      "SUBSERIE: Schar",
+      "PACKEDSKUQUANTITY: 5",
+      "SINGLESKUSIZE: 300g",
+      "SIZETYPE: g",
+      "PACKEDUNITQUANTITY: 5",
+      "PACKAGING: Can",
+      "SKUNAME: Schar Cereal Flakes, 300 g",
+      "VEGAN: No",
+      "GLUTEN: No",
+      "ORGANIC: No",
+      "FLAVOUR: That You Love"
+    ],
+    "missing_data": []
+  }
+}
